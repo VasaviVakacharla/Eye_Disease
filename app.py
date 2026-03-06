@@ -113,6 +113,15 @@ def load_models():
             logger.info("✅ EfficientNetB0 model loaded successfully (h5 format)")
         else:
             logger.warning("❌ EfficientNetB0 model not found")
+            
+        if os.path.exists("./InceptionResNetV2_model.keras"):
+            inceptionresnet_model = tf.keras.models.load_model("./InceptionResNetV2_model.keras", custom_objects=custom_objects)
+            logger.info("✅ InceptionResNetV2 model loaded successfully")
+        elif os.path.exists("./InceptionResNetV2_model.h5"):
+            inceptionresnet_model = tf.keras.models.load_model("./InceptionResNetV2_model.h5", custom_objects=custom_objects)
+            logger.info("✅ InceptionResNetV2 model loaded successfully (h5 format)")
+        else:
+            logger.warning("❌ InceptionResNetV2 model not found")
 
     except Exception as e:
         logger.error(f"❌ Error loading models: {str(e)}")

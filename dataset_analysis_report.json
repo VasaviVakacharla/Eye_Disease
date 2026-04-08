@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-04-07T09:02:49.978126",
+  "train_split": {
+    "total_images": 3343,
+    "class_distribution": {
+      "cataract": 830,
+      "diabetic_retinopathy": 855,
+      "glaucoma": 805,
+      "normal": 853
+    },
+    "class_percentages": {
+      "cataract": 24.83,
+      "diabetic_retinopathy": 25.58,
+      "glaucoma": 24.08,
+      "normal": 25.52
+    }
+  },
+  "val_split": {
+    "total_images": 838,
+    "class_distribution": {
+      "cataract": 208,
+      "diabetic_retinopathy": 214,
+      "glaucoma": 202,
+      "normal": 214
+    },
+    "class_percentages": {
+      "cataract": 24.82,
+      "diabetic_retinopathy": 25.54,
+      "glaucoma": 24.11,
+      "normal": 25.54
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-04-05T11:52:59.630656",
+  "checks": {
+    "Train and predict use same resize method": false,
+    "ImageNet standardization applied": false,
+    "Correct input size for each model": false,
+    "Medical image enhancement is optional but consistent": false,
+    "Batch dimension added correctly": false,
+    "Data type is float32": false
+  }
+}
